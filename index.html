@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <section class="board-wrap">
+      <div class="title">
+        <div class="logo">TTT</div>
+        <div>
+          <h1>Tic-Tac-Toe</h1>
+          <div class="muted">friendly nature — unbeatable AI</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn primary" id="newBtn">New Game</button>
+        <button class="btn" id="modeBtn">Mode: vs AI</button>
+        <button class="btn" id="firstBtn">You: X (first)</button>
+      </div>
+
+      <div class="board card" id="board"></div>
+
+      <div class="muted">Tip: Tap a cell to play. Switch to "2 players" to play locally.</div>
+    </section>
+
+    <aside class="panel">
+      <div class="card">
+        <div class="status" id="status">Start a new game</div>
+        <div class="muted">Game info</div>
+      </div>
+
+      <div class="card">
+        <div class="muted">Score</div>
+        <div class="score" id="score">
+          <div class="item"><div id="scoreYou">0</div><div class="muted">You</div></div>
+          <div class="item"><div id="scoreDraw">0</div><div class="muted">Draws</div></div>
+          <div class="item"><div id="scoreAI">0</div><div class="muted">AI / Opp</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="muted">Settings</div>
+        <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">
+          <label class="muted">Difficulty:</label>
+          <select id="difficulty">
+            <option value="hard">Hard (unbeatable)</option>
+            <option value="easy">Easy (random)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card footer">play with lots of fun</div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
